@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>✨LP Fashion Store✨</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    body {
+      font-family: "Times New Roman", serif;
+      background: white;
+          }
+    header {
+      background: black;
+      color: pink;
+      padding: 15px;
+      text-align: center;
+    }
+    nav a {
+      margin: 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      padding: 20px; 
+    }
+    section {
+      margin-bottom: 50px;
+    }
+    h2 {
+      margin-bottom: 15px;
+      color: black;
+    }
+    .gallery {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .item {
+      background: white;
+      padding: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+      width: 180px;
+      transition: transform 0.2s ease-in-out;
+    }
+    .item:hover {
+      transform: scale(1.05);
+    }
+    .item img {
+      width: 150px;              
+      height: 200px;       
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .item p {
+      margin: 10px 0;
+      font-weight: bold;
+    }
+    .item button {
+      margin: 5px;
+      padding: 6px 14px;
+      border: none;
+      border-radius: 20px;
+      background: black;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .item button:hover {
+      background: blue;
+    }
+    footer {
+      background: black;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .social-icons a {
+      margin: 0 10px;
+      color: white;
+      font-size: 20px;
+      transition: color 0.3s;
+    }
+    .social-icons a:hover {
+      color: pink;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>✨LP Fashion Store✨</h1>
+    <nav>
+      <a href="#clothes">Clothes</a>
+      <a href="#jewellery">Jewellery</a>
+      <a href="#bags">Bags</a>
+      <a href="#footwear">Footwear</a>
+      <a href="#accessories">Accessories</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section id="clothes">
+      <h2>Clothes</h2>
+      <div class="gallery">
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/17342735/1bab0_512.avif?width=200" alt="Dress">
+          <p>Trendy Dress</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+          <button>Size</button>
+        </div>
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/542116241/bvdqa_512.avif?width=200" alt="Shirt">
+          <p>Stylish Shirt</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+          <button>Size</button>
+        </div>
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/479002562/kz5dq_512.avif?width=200" alt="Jeans">
+          <p>Comfort Jeans</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+          <button>Size</button>
+        </div>
+      </div>
+    </section>
+    <section id="jewellery">
+      <h2>Jewellery</h2>
+      <div class="gallery">
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/544705293/r6iaz_512.avif?width=200" alt="Necklace">
+          <p>Elegant Necklace</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+        </div>
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/217145510/lou48_512.avif?width=200" alt="Earrings">
+          <p>Classic Earrings</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+        </div>
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/407550001/1hgeu_512.avif?width=200" alt="Bracelet">
+          <p>Stylish Bracelet</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+        </div>
+      </div>
+    </section>
+    <section id="bags">
+      <h2>Bags</h2>
+      <div class="gallery">
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/377819345/jpup0_512.avif?width=200" alt="Handbag">
+          <p>Trendy Handbag</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+        </div>
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/435724891/5sg2u_512.avif?width=200" alt="Backpack">
+          <p>Casual Backpack</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+        </div>
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/437313991/gukm8_512.avif?width=200" alt="Clutch">
+          <p>Elegant Clutch</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+        </div>
+      </div>
+    </section>
+    <section id="footwear">
+      <h2>Footwear</h2>
+      <div class="gallery">
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/438903144/szos9_512.avif?width=200" alt="Sneakers">
+          <p>Trendy Sneakers</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+<button>Size</button>
+        </div>
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/472905827/mzczw_512.avif?width=200" alt="Heels">
+          <p>Stylish Heels</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+<button>Size</button>
+        </div>
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/125710857/mjrkn_512.avif?width=200" alt="Sandals">
+          <p>Comfort Sandals</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+<button>Size</button>
+        </div>
+      </div>
+    </section>
+    <section id="accessories">
+      <h2>Accessories</h2>
+      <div class="gallery">
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/381207643/kv0tw_512.avif?width=200" alt="Watch">
+          <p>Smart Watch</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+        </div>
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/470219627/8yyjy_512.avif?width=200" alt="Sunglasses">
+          <p>Trendy Sunglasses</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+        </div>
+        <div class="item">
+          <img src="https://images.meesho.com/images/products/310152694/i3gcd_512.avif?width=200" alt="Scarf">
+          <p>Fashion Scarf</p>
+          <button>Add to Cart</button>
+          <button>Buy Now</button>
+        </div>
+      </div>
+    </section>
+  </div> 
+  <footer>
+    <p>Follow us on:</p>
+    <div class="social-icons">
+      <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+    <p>&copy; 2025 LP Fashion Store | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
