@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LP Fashion Store</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <h1>✨ LP Fashion Store ✨</h1>
+
+    <nav>
+        <a href="#clothes">Clothes</a>
+        <a href="#jewellery">Jewellery</a>
+        <a href="#bags">Bags</a>
+        <a href="#footwear">Footwear</a>
+        <a href="#accessories">Accessories</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <section id="clothes">
+        <h2>Clothes</h2>
+        <div class="gallery">
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/17342735/1bab0_512.avif?width=200" alt="Dress">
+                <p>Trendy Dress</p>
+                <button onclick="addToCart('Trendy Dress')">Add to Cart</button>
+                <button onclick="buyNow('Trendy Dress')">Buy Now</button>
+                <button onclick="selectSize()">Size</button>
+            </div>
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/542116241/bvdqa_512.avif?width=200" alt="Shirt">
+                <p>Stylish Shirt</p>
+                <button onclick="addToCart('Stylish Shirt')">Add to Cart</button>
+                <button onclick="buyNow('Stylish Shirt')">Buy Now</button>
+                <button onclick="selectSize()">Size</button>
+            </div>
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/479002562/kz5dq_512.avif?width=200" alt="Jeans">
+                <p>Comfort Jeans</p>
+                <button onclick="addToCart('Comfort Jeans')">Add to Cart</button>
+                <button onclick="buyNow('Comfort Jeans')">Buy Now</button>
+                <button onclick="selectSize()">Size</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="jewellery">
+        <h2>Jewellery</h2>
+        <div class="gallery">
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/544705293/r6iaz_512.avif?width=200" alt="Necklace">
+                <p>Elegant Necklace</p>
+                <button onclick="addToCart('Elegant Necklace')">Add to Cart</button>
+                <button onclick="buyNow('Elegant Necklace')">Buy Now</button>
+            </div>
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/217145510/lou48_512.avif?width=200" alt="Earrings">
+                <p>Classic Earrings</p>
+                <button onclick="addToCart('Classic Earrings')">Add to Cart</button>
+                <button onclick="buyNow('Classic Earrings')">Buy Now</button>
+            </div>
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/407550001/1hgeu_512.avif?width=200" alt="Bracelet">
+                <p>Stylish Bracelet</p>
+                <button onclick="addToCart('Stylish Bracelet')">Add to Cart</button>
+                <button onclick="buyNow('Stylish Bracelet')">Buy Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="bags">
+        <h2>Bags</h2>
+        <div class="gallery">
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/377819345/jpup0_512.avif?width=200" alt="Handbag">
+                <p>Trendy Handbag</p>
+                <button onclick="addToCart('Trendy Handbag')">Add to Cart</button>
+                <button onclick="buyNow('Trendy Handbag')">Buy Now</button>
+            </div>
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/435724891/5sg2u_512.avif?width=200" alt="Backpack">
+                <p>Casual Backpack</p>
+                <button onclick="addToCart('Casual Backpack')">Add to Cart</button>
+                <button onclick="buyNow('Casual Backpack')">Buy Now</button>
+            </div>
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/437313991/gukm8_512.avif?width=200" alt="Clutch">
+                <p>Elegant Clutch</p>
+                <button onclick="addToCart('Elegant Clutch')">Add to Cart</button>
+                <button onclick="buyNow('Elegant Clutch')">Buy Now</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="footwear">
+        <h2>Footwear</h2>
+        <div class="gallery">
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/438903144/szos9_512.avif?width=200" alt="Sneakers">
+                <p>Trendy Sneakers</p>
+                <button onclick="addToCart('Trendy Sneakers')">Add to Cart</button>
+                <button onclick="buyNow('Trendy Sneakers')">Buy Now</button>
+                <button onclick="selectSize()">Size</button>
+            </div>
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/472905827/mzczw_512.avif?width=200" alt="Heels">
+                <p>Stylish Heels</p>
+                <button onclick="addToCart('Stylish Heels')">Add to Cart</button>
+                <button onclick="buyNow('Stylish Heels')">Buy Now</button>
+                <button onclick="selectSize()">Size</button>
+            </div>
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/125710857/mjrkn_512.avif?width=200" alt="Sandals">
+                <p>Comfort Sandals</p>
+                <button onclick="addToCart('Comfort Sandals')">Add to Cart</button>
+                <button onclick="buyNow('Comfort Sandals')">Buy Now</button>
+                <button onclick="selectSize()">Size</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="accessories">
+        <h2>Accessories</h2>
+        <div class="gallery">
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/381207643/kv0tw_512.avif?width=200" alt="Watch">
+                <p>Smart Watch</p>
+                <button onclick="addToCart('Smart Watch')">Add to Cart</button>
+                <button onclick="buyNow('Smart Watch')">Buy Now</button>
+            </div>
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/470219627/8yyjy_512.avif?width=200" alt="Sunglasses">
+                <p>Trendy Sunglasses</p>
+                <button onclick="addToCart('Trendy Sunglasses')">Add to Cart</button>
+                <button onclick="buyNow('Trendy Sunglasses')">Buy Now</button>
+            </div>
+
+            <div class="item">
+                <img src="https://images.meesho.com/images/products/310152694/i3gcd_512.avif?width=200" alt="Scarf">
+                <p>Fashion Scarf</p>
+                <button onclick="addToCart('Fashion Scarf')">Add to Cart</button>
+                <button onclick="buyNow('Fashion Scarf')">Buy Now</button>
+            </div>
+
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>Follow us on:</p>
+
+    <div class="social-icons">
+        <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+
+    <p>&copy; 2026 LP Fashion Store | All Rights Reserved</p>
+</footer>
+
+<!-- Connect JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
